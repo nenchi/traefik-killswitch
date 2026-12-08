@@ -26,6 +26,11 @@
       "automerge": true
     },
     {
+      "description": "Yaegi: stay on v0, the runtime Traefik 3.x runs plugins with (v2 is only an experimental option from Traefik 3.8). Drop this when Traefik makes v2 the default.",
+      "matchPackageNames": ["traefik/yaegi"],
+      "allowedVersions": "<1"
+    },
+    {
       "description": "Major updates (Traefik v4): PR only, merged by hand",
       "matchUpdateTypes": ["major"],
       "automerge": false
