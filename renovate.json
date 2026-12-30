@@ -4,6 +4,8 @@
   "labels": ["dependencies"],
   "platformAutomerge": false,
   "dependencyDashboard": false,
+  "description": "Updates come on Tuesdays in one PR, merged once its tests are green: one patch release a week. Security alerts come at once.",
+  "schedule": ["* * * * 2"],
   "customManagers": [
     {
       "description": "Traefik and Yaegi versions the CI tests run against (# renovate: comments in ci.yml)",
